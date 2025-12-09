@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мій сайт — Про мене</title>
+  <meta name="description" content="Сторінка про автора сайту.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Пропустити до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="brand"><a href="index.html">Мій сайт</a></h1>
+      <nav class="nav" aria-label="Головне меню">
+        <a href="index.html">Головна</a>
+        <a class="active" href="about.html">Про мене</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article class="card">
+      <h2>Про мене</h2>
+      <p>Коротка інформація про автора сайту. Можна описати навчання, інтереси, навички.</p>
+
+      <h3>Навички</h3>
+      <table class="skills">
+        <thead>
+          <tr><th>Технологія</th><th>Рівень</th><th>Досвід (роки)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML5</td><td>Впевнений</td><td>2</td></tr>
+          <tr><td>CSS3</td><td>Впевнений</td><td>2</td></tr>
+          <tr><td>JavaScript</td><td>Базовий</td><td>1</td></tr>
+        </tbody>
+      </table>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="y"></span> Мій сайт.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

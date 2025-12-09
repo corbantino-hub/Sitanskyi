@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мій сайт — Галерея</title>
+  <meta name="description" content="Галерея зображень та карток.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Пропустити до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="brand"><a href="index.html">Мій сайт</a></h1>
+      <nav class="nav" aria-label="Головне меню">
+        <a href="index.html">Головна</a>
+        <a href="about.html">Про мене</a>
+        <a class="active" href="gallery.html">Галерея</a>
+        <a href="contact.html">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="card">
+      <h2>Галерея</h2>
+      <div class="gallery">
+        <figure class="photo">
+          <img src="images/sample1.jpg" alt="Зразок зображення 1">
+          <figcaption>Підпис до зображення 1</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/sample2.jpg" alt="Зразок зображення 2">
+          <figcaption>Підпис до зображення 2</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/sample3.jpg" alt="Зразок зображення 3">
+          <figcaption>Підпис до зображення 3</figcaption>
+        </figure>
+      </div>
+      <p class="note">Поклади власні фото у папку <code>images/</code> і заміни <code>sample*.jpg</code>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="y"></span> Мій сайт.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

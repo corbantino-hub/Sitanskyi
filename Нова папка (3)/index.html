@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мій сайт — Головна</title>
+  <meta name="description" content="Персональний сайт: головна, про мене, галерея, контакти. Семантичний HTML, адаптивний CSS.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Пропустити до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="brand"><a href="index.html">Мій сайт</a></h1>
+      <nav class="nav" aria-label="Головне меню">
+        <a class="active" href="index.html">Головна</a>
+        <a href="about.html">Про мене</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero card">
+      <h2>Вітаю!</h2>
+      <p class="lead">Це стартовий шаблон на чистому HTML + CSS. Валідний, адаптивний, зручний для розширення.</p>
+      <div class="cta-row">
+        <a class="btn" href="#features">Можливості</a>
+        <a class="btn outline" href="about.html">Про мене</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid card">
+      <article class="feature">
+        <img src="images/illus1.svg" alt="Ілюстрація: семантичні блоки">
+        <h3>Семантика</h3>
+        <p>Використано &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt;, &lt;footer&gt; і правильну ієрархію заголовків.</p>
+      </article>
+      <article class="feature">
+        <img src="images/illus2.svg" alt="Ілюстрація: адаптивний дизайн">
+        <h3>Адаптивність</h3>
+        <p>Гнучкі сітки, шрифти, контраст. Зручно на мобільному та десктопі.</p>
+      </article>
+      <article class="feature">
+        <img src="images/illus3.svg" alt="Ілюстрація: доступність">
+        <h3>Доступність</h3>
+        <p>Skip-link, фокус-стилі, читабельні кольори. Легко переглядати з клавіатури.</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Контент</h2>
+      <p>Приклад великого абзацу та списку з внутрішнім посиланням <a href="#top">нагорy ↑</a>.</p>
+      <ul>
+        <li>Маркерований пункт;</li>
+        <li>Другий пункт;</li>
+        <li>Третій пункт.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="y"></span> Мій сайт. Всі права захищено.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
